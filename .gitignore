@@ -1,0 +1,46 @@
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node.js
+GPS-Tracker Server/node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+.pnpm-debug.log
+
+# Keil MDK-ARM / STM32 Build Outputs & Temporary Files
+*.o
+*.d
+*.crf
+*.axf
+*.map
+*.htm
+*.lnp
+*.sct
+*.dep
+*.lst
+*.build_log.htm
+*.bak
+*.obj
+*.iex
+*.tra
+JLinkLog.txt
+*.uvguix.*
+GPS_Tracker/GPS_Tracker+SMS/MDK-ARM/DebugConfig/
+GPS_Tracker/GPS_Tracker+SMS/MDK-ARM/RTE/
+
+# Ignore compiled binary files (optional, depends on your preference)
+*.hex
+*.bin
+*.elf
+
+# VS Code / IDEs
+.vscode/
+.idea/
+cmake-build-*/
