@@ -202,7 +202,7 @@ void gprs_setup()
   memset((void *)sim_rx_buffer, NULL, 512);
   rx_index = 0;
 
-  send_at_command_line("AT+CSTT=\"weborange\",\"\",\"\""); // Set APN
+  send_at_command_line("AT+CSTT=\"YOUR_APN\",\"\",\"\""); // Set APN
   HAL_Delay(1000);
   HAL_UART_Transmit(&huart3, (uint8_t *)sim_rx_buffer, strlen((char *)sim_rx_buffer), UART_TIMEOUT);
   memset((void *)sim_rx_buffer, NULL, 512);
